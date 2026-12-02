@@ -34,6 +34,7 @@
     height: 0.25rem;
     background-color: white;
     border-radius: 1rem;
+    border-color: white;
 }
 .dividerCustomLine:first-child{
   margin-right: 1rem;
@@ -41,7 +42,7 @@
 .dividerCustomLine:last-child{
   margin-left: 1rem;
 }
-.dividerCustomIcon img{
+.dividerCustomIcon{
     width: 2rem;
 }
 .subHeading {
