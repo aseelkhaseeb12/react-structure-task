@@ -41,12 +41,12 @@
     flex-wrap: wrap;
     justify-content: center;
     column-gap: 1.25rem;
+    row-gap: 3rem;
     margin: 0 -0.75rem;
     padding: 0 0.75rem;
 }
 .imageParent{
     width: calc(33.33333333% - 1.25rem);
-    margin-bottom: 3rem;
     cursor: pointer;
     border-radius: 0.5rem;
     overflow: hidden;
