@@ -6,9 +6,10 @@ import game from "./../../assets/portfolio/game.png"
 import safe from "./../../assets/portfolio/safe.png"
 import submarine from "./../../assets/portfolio/submarine.png"
 
-function Portfolio(){
+export default function Portfolio(){
 
-    return <section className={styles.portSection}>
+    return (
+        <section className={styles.portSection}>
                 <div className={styles.portContainer}>
                     <h2 className={styles.portHeading}>portfolio</h2>
                     <div className={styles.dividerCustom}>
@@ -42,6 +43,5 @@ function Portfolio(){
                     </div>
                 </div>
             </section>
+    )
 }
-
-export default Portfolio;

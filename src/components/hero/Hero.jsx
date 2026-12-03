@@ -1,9 +1,10 @@
 import styles from "./hero.module.css";
 import avatarImage from "./../../assets/avataaars.svg"
 
-function Hero(){
+export default function Hero(){
 
-    return <section className={styles.heroSection}>
+    return (
+        <section className={styles.heroSection}>
                 <div className={styles.heroContainer}>
                     <img className={styles.heroImage} src={avatarImage} alt="Avatar Image" />
                     <h1 className={styles.heroHeading}>Start Bootstrap</h1>
@@ -19,6 +20,5 @@ function Hero(){
                     <p className={styles.subHeading}>Graphic Artist - Web Designer - Illustrator</p>
                 </div>
             </section>
+    )
 }
-
-export default Hero;

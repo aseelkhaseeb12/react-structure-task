@@ -1,8 +1,9 @@
 import styles from "./header.module.css";
 
-function Header(){
+export default function Header(){
 
-    return <section className={styles.headerSection}>
+    return (
+        <section className={styles.headerSection}>
             <div className={styles.containerContent}>
                 <a href="./../../App.jsx" className={styles.navbarBrand}>start bootstrap</a>
                 <nav> 
@@ -20,6 +21,5 @@ function Header(){
                 </nav>
             </div>
         </section>
+    )
 }
-
-export default Header;

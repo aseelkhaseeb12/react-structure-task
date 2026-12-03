@@ -1,0 +1,68 @@
+.aboutSection {
+    padding: 6rem 0;
+    background-color: #1abc9c;
+    color: #fff;
+}
+.aboutContainer{
+    width: 85%;
+    margin: 0 auto
+}
+.aboutHeading{
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 2.25rem;
+    line-height: 2rem;
+}
+.dividerCustom{
+    margin: 1.25rem 0 1.5rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dividerCustomLine{
+    width: 100%;
+    max-width: 7rem;
+    height: 0.25rem;
+    background-color: #fff;
+    border-radius: 1rem;
+    border-color: #fff;
+}
+.dividerCustomLine:first-child{
+  margin-right: 1rem;
+}
+.dividerCustomLine:last-child{
+  margin-left: 1rem;
+}
+.dividerCustomIcon{
+    width: 2rem;
+}
+.aboutDiscription{
+    display: flex;
+    justify-content: center;
+    margin: 0 -0.75rem;
+}
+.firstDiscription, .secondDiscription{
+    width: 33.33333333%;
+    padding: 0 1rem;
+}
+.firstDiscription{
+    margin-left: auto;
+}
+.secondDiscription{
+    margin-right: auto;
+}
+.lead{
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+}
+@media (min-width: 992px){
+  .aboutSection{
+    padding-block: 6rem;
+  }
+  .aboutHeading{
+    font-size: 3rem;
+    line-height: 2.5rem;
+  }
+}
