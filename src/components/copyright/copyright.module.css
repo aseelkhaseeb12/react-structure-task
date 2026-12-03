@@ -1,0 +1,14 @@
+.copyright{
+    background-color: #1a252f;
+    text-align: center;
+    color: white;
+    padding: 1.5rem 0;
+}
+.copyrightContainer{
+    width: 85%;
+    margin: 0 auto
+}
+
+.copyrightContainer small{
+    font-size: 0.875em;
+}
